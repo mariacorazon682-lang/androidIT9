@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My App</string>
+    <string name="title_activity_fullscreen">FullscreenActivity</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="comment">💬Comment</string>
+    <string name="like">👍Like</string>
+    <string name="you">You</string>
+    <string name="todo">TODO</string>
+    <string name="TODO">TODO</string>
+    <string name="facebook">facebook</string>
+</resources>
